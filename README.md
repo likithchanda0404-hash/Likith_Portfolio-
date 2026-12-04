@@ -1,4 +1,4 @@
-# Likith Chanda | Data Analyst Portfolio
+# Likith Chanda | Data Engineer Portfolio
 
 My personal portfolio showcasing projects in SQL, Python, Power BI, and business analytics, alongside my professional experience, education, and resume.
 
@@ -6,7 +6,7 @@ My personal portfolio showcasing projects in SQL, Python, Power BI, and business
 
 ## About Me
 
-I work with SQL, Python, Power BI, and Excel to prepare data, investigate patterns, build dashboards, and communicate business insights. My analytics experience spans healthcare and logistics. I hold a Master’s in Computer Science from the University of Illinois Springfield.
+I build SQL and Python pipelines for financial services and logistics. My work focuses on data quality, transaction validation, and shipment reconciliation. I hold a master’s in Computer Science from the University of Illinois Springfield.
 
 ## Featured Projects
 
